@@ -1,4 +1,4 @@
-https://www.holloways.co.uk/c/14-categories_1_category_main/garden-furniture.jpg Patio or garden furnishings, often named porch furnishings or outdoor furnishings, is usually a type of furnishings specifically developed for outdoor use. It is actually commonly created from weather-resistant materials including lightweight aluminum that will not decay. The most ancient surviving forms of garden furnishings were found within the garden of Pompeii.
+Patio or garden furnishings, often named porch furnishings or outdoor furnishings, is usually a type of furnishings specifically developed for outdoor use. It is actually commonly created from weather-resistant materials including lightweight aluminum that will not decay. The most ancient surviving forms of garden furnishings were found within the garden of Pompeii.
 
 Seat
 
