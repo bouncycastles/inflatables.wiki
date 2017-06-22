@@ -1,10 +1,12 @@
+![Backyard furniture](https://cdn.pixabay.com/photo/2017/01/31/23/16/bench-2028087__340.png)
+
 Patio or garden furnishings, often named porch furnishings or outdoor furnishings, is usually a type of furnishings specifically developed for outdoor use. It is actually commonly created from weather-resistant materials including lightweight aluminum that will not decay. The most ancient surviving forms of garden furnishings were found within the garden of Pompeii.
 
-Seat
+## Seat
 
 Patio furniture is generally traded as a garden and patio collection containing a patio table, 4 or 6 chairs, and also a (parasol). The picnic dining table is normally used for sole purpose of consuming eating outdoor. Long chairs, known as chaise longue, can also be widespread products. Recently seat furnishings can be implemented for conversing locations working with products including couches.
 
-Heat regulation
+## Heat regulation
 
 The United kingdom 'garden parasol' or American 'garden umbrella' will be the phrase for any specialized sort of patio umbrella created to provide shade from the sun. Parasols usually secured within a weighted base or possibly a built-in mount in the paving. Some are transportable about outdoor tables as well as seats, others centred by way of a hole mid-table.
 
@@ -12,11 +14,11 @@ Garden and patio warmers may be implemented to enable folks to remain outdoors d
 
 Modular outside fire bowls as well as portable fire bowls have grow to be widely obtainable in lots of materials to boost outside experiencing. The long clay Chimeneas of North America are usually an instance.
 
-Components
+## Components
 
 Present outdoor add-ons consist of products for example bath tubs for birds, herbal stands, planter containers plus trellises to incorporate detail for an garden area.
 
-Materials
+## Materials
 
 By far the most frequently marketed forms of garden sets are made of plastic, wood, lightweight aluminum, wicker, along with wrought iron.
 
