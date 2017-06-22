@@ -7,14 +7,14 @@ On the list of most recognized suppliers of Oak wood Backyard Home furniture is 
 The covers, side panels, face, face-frame along with racks have durable oak or cherry wood, even though pieces of oak wood material and cherry veneers might be applied. The Amish our prideful to claim that with no particle board, with no press board, and absolutely no Masonite form supplies implemented with any of their furniture simply authentic solid oak selected and planted on their very own property.
 
 
-Design of Oak Furnishings
+## Design of Oak Furnishings
 
 The biological variations in strong wood materials have the cherry along with solid oak furniture gorgeous. Each and every piece of Garden Oak Furnishings is usually unique in traits as oak wood grain varies in color. 
 
 After you work with natural timber blemish the appearance will vary if you would like to have a consistent colour you'll need to work with a distinct marks.
 
 
-Solid Oak Furnishings - How It is Developed
+## Solid Oak Furnishings - How It is Developed
 
 The Amish normally put a topcoat by way of state in the art catalyzed clear finish having a satin shine. This appears like a hand rubbed pekin finish off, yet offers fantastic coverage and opposition through moisture as diverse as water, apple cider vinegar, cups of coffee, as well as paint softener. 
 
@@ -23,7 +23,7 @@ This makes it possible for you to utilize your furnishings with comfort and ease
 That is exactly why a number of men and women favor Amish piece of furniture for Oak Garden Pieces of furniture high-quality and sturdiness assured. A spectacular set up for your backyard originates from possessing Oak Patio Home furniture.
 
 
-Points to Expect from your Oak Furniture
+## Points to Expect from your Oak Furniture
 
 Your Cedar planks Station offers Chinese Oak house furniture at an economical rate and also shipping and delivery is normally totally free. The Oak Adirondack items Seats comes partly assembled having solid metal hardware. 
 
@@ -34,7 +34,7 @@ The Cedar Station will be delighted to provide Oak Outdoor Furniture all parts a
 A good number of craftsmanship is utilized to make this lovely Garden Patio Furniture set nevertheless it still maybe purchased at a simple hundred dollars with totally free shipping and delivering.
 
 
-A Cedar Station
+## A Cedar Station
 
 `The Cedar Plant many of the more elegant garden furnishings produced with oak wood, teak, plus cedar. They manufacture all forms for porch seat, dining room chairs, Adirondack patio chairs, benches, moving seats, terrace swing chairs, plus a lot more. The usage of Chinese Oak wood tends to make all item cheaper using the identical high quality look as solid oak in common timber- <a href="http://www.gardenfurnituresale.org/category/rattan-garden-furniture">Quality stuff</a>. 
 
